@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Ony1kdu8Sfe3NpgTfeypmYKiCHVb8R3nxFkOJXukh+c=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2088516_employ_0.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-26 06:51:44</sys_created_on>
+        <sys_id>1ecd7133c3720310b6e2f73ed4013138</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2088516_employ_0.admin</sys_name>
+        <sys_package display_value="Employee Center" source="x_2088516_employ_0">46cd7133c3720310b6e2f73ed401310e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Center">46cd7133c3720310b6e2f73ed401310e</sys_scope>
+        <sys_update_name>sys_user_role_1ecd7133c3720310b6e2f73ed4013138</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-26 06:51:44</sys_updated_on>
+    </sys_user_role>
+</record_update>
